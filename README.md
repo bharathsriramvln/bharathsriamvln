@@ -5,7 +5,7 @@
 ## Currently Working On
 - **Linux & Troubleshooting:** OverTheWire Bandit (Level 25+), SadServers, Greg's Wiki BashGuide
 - **Web Security:** HTTP fundamentals & PortSwigger Web Security Academy
-- **Upcoming Projects:** Python Port Scanner, Log Analyzer, Wazuh SIEM Home Lab
+- **Projects Completed:** Python Port Scanner, Log Analyzer, Wazuh SIEM Home Lab
 
 ## Tools & Stack
 Python · C · Bash · Ubuntu (WSL 2) · Nmap · Git
